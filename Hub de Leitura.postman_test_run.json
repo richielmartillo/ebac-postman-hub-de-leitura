@@ -1,0 +1,625 @@
+{
+	"id": "167d261e-95aa-4d8c-834c-35740b0c1d51",
+	"name": "Hub de Leitura",
+	"timestamp": "2026-03-04T21:37:00.033Z",
+	"collection_id": "52638284-9ff28209-91b0-46e2-b2b5-f28f43e4d99d",
+	"folder_id": 0,
+	"environment_id": "52638284-4496a022-839f-4525-a72c-51062e01110a",
+	"totalPass": 11,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-03-04T21:36:57.800Z",
+	"totalFail": 7,
+	"results": [
+		{
+			"id": "5baeeb66-d69b-48bf-a704-b3389675da0e",
+			"name": "Cadastrar usuário",
+			"url": "http://localhost:3000/api/users",
+			"time": 131,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Deve validar se o status code é 201": true,
+				"Deve validar a mensagem de sucesso": true
+			},
+			"testPassFailCounts": {
+				"Deve validar se o status code é 201": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Deve validar a mensagem de sucesso": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				131
+			],
+			"allTests": [
+				{
+					"Deve validar se o status code é 201": true,
+					"Deve validar a mensagem de sucesso": true
+				}
+			]
+		},
+		{
+			"id": "752517d1-ffc2-48d2-96f1-d98b7fa9566d",
+			"name": "Cadastrar usuário com email inválido",
+			"url": "http://localhost:3000/api/users",
+			"time": 4,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"Deve validar se o status code é 400": true,
+				"Deve validar a mensagem de erro": true
+			},
+			"testPassFailCounts": {
+				"Deve validar se o status code é 400": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Deve validar a mensagem de erro": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				4
+			],
+			"allTests": [
+				{
+					"Deve validar se o status code é 400": true,
+					"Deve validar a mensagem de erro": true
+				}
+			]
+		},
+		{
+			"id": "e011d5e6-bcdb-4aae-9505-a16077ed0db5",
+			"name": "Listar usuários",
+			"url": "http://localhost:3000/api/users?limit=20",
+			"time": 3,
+			"responseCode": {
+				"code": 401,
+				"name": "Unauthorized"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "e046e000-be1c-4a83-ab08-ac0481a9ce41",
+			"name": "Alterar usuário",
+			"url": "http://localhost:3000/api/users/22",
+			"time": 3,
+			"responseCode": {
+				"code": 401,
+				"name": "Unauthorized"
+			},
+			"tests": {
+				"Status code é 200": false,
+				"Validar mensagem de sucesso": false
+			},
+			"testPassFailCounts": {
+				"Status code é 200": {
+					"pass": 0,
+					"fail": 1
+				},
+				"Validar mensagem de sucesso": {
+					"pass": 0,
+					"fail": 1
+				}
+			},
+			"times": [
+				3
+			],
+			"allTests": [
+				{
+					"Status code é 200": false,
+					"Validar mensagem de sucesso": false
+				}
+			]
+		},
+		{
+			"id": "10d39205-5495-41e7-a331-21bf52138782",
+			"name": "Deletar usuário",
+			"url": "http://localhost:3000/api/users/30",
+			"time": 5,
+			"responseCode": {
+				"code": 401,
+				"name": "Unauthorized"
+			},
+			"tests": {
+				"Status code é 404": false
+			},
+			"testPassFailCounts": {
+				"Status code é 404": {
+					"pass": 0,
+					"fail": 1
+				}
+			},
+			"times": [
+				5
+			],
+			"allTests": [
+				{
+					"Status code é 404": false
+				}
+			]
+		},
+		{
+			"id": "2b8e26a9-c174-4a89-9a5f-b96d9d3e138f",
+			"name": "Listar usuário por ID",
+			"url": "http://localhost:3000/api/users/14",
+			"time": 3,
+			"responseCode": {
+				"code": 401,
+				"name": "Unauthorized"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "64e051ce-b8fc-43a3-95a6-2458d2c21a4e",
+			"name": "Login com usuário padrão",
+			"url": "http://localhost:3000/api/login",
+			"time": 93,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				93
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "06233610-68df-425f-8abb-743a411cdf9c",
+			"name": "Login com usuário administrador",
+			"url": "http://localhost:3000/api/login",
+			"time": 98,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				98
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "2925ac56-b32d-4544-b7c1-d7c2d83a70ce",
+			"name": "Listar reservas",
+			"url": "http://localhost:3000/api/reservations?status=active&limit=20&offset=0&orderBy=desc",
+			"time": 4,
+			"responseCode": {
+				"code": 401,
+				"name": "Unauthorized"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				4
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "507007ab-14a8-407d-85a7-421df4a69f84",
+			"name": "Atualizar reservas",
+			"url": "http://localhost:3000/api/admin/reservations/4",
+			"time": 4,
+			"responseCode": {
+				"code": 401,
+				"name": "Unauthorized"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				4
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "42c46cb6-84fa-48be-a3d6-eaa04f2e3839",
+			"name": "Estender prazo de devolução",
+			"url": "http://localhost:3000/api/admin/reservations/4/extend",
+			"time": 5,
+			"responseCode": {
+				"code": 401,
+				"name": "Unauthorized"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				5
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "78fbb7eb-0c37-40a2-aa44-f08c0d33af5f",
+			"name": "Listar todos os livros disponíveis",
+			"url": "http://localhost:3000/api/books/categories",
+			"time": 5,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Deve validar se o status code é 200 ": true
+			},
+			"testPassFailCounts": {
+				"Deve validar se o status code é 200 ": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				5
+			],
+			"allTests": [
+				{
+					"Deve validar se o status code é 200 ": true
+				}
+			]
+		},
+		{
+			"id": "fe75ea32-ebd2-4cc4-af34-c4a11cef3916",
+			"name": "Listar livros usando filtro",
+			"url": "http://localhost:3000/api/books?category=Fantasia&available=true&limit=5&offset=0&orderBy=title&order=ASC",
+			"time": 5,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code é 200": true,
+				"Deve validar se trouxe o livro O Hibbit": true
+			},
+			"testPassFailCounts": {
+				"Status code é 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Deve validar se trouxe o livro O Hibbit": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				5
+			],
+			"allTests": [
+				{
+					"Status code é 200": true,
+					"Deve validar se trouxe o livro O Hibbit": true
+				}
+			]
+		},
+		{
+			"id": "f5c7a478-5a7c-40b8-85db-03cef558c6d1",
+			"name": "Listar categorias disponíveis",
+			"url": "http://localhost:3000/api/books/categories",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code é 200": true
+			},
+			"testPassFailCounts": {
+				"Status code é 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				3
+			],
+			"allTests": [
+				{
+					"Status code é 200": true
+				}
+			]
+		},
+		{
+			"id": "5ad7ee25-057d-4632-8313-cb14f1484089",
+			"name": "Eliminar livro",
+			"url": "http://localhost:3000/api/books/8",
+			"time": 5,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Status code is 401": false,
+				"Deve validar com mensagem de erro quando livro não for encontrado": true
+			},
+			"testPassFailCounts": {
+				"Status code is 401": {
+					"pass": 0,
+					"fail": 1
+				},
+				"Deve validar com mensagem de erro quando livro não for encontrado": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				5
+			],
+			"allTests": [
+				{
+					"Status code is 401": false,
+					"Deve validar com mensagem de erro quando livro não for encontrado": true
+				}
+			]
+		},
+		{
+			"id": "dfb56d17-76e2-4121-b768-4bbb29c6a442",
+			"name": "Detalhe do livro",
+			"url": "http://localhost:3000/api/books/5",
+			"time": 7,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				7
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "1bf5e46c-6260-4ad8-ba5f-f5ab4a5a92e5",
+			"name": "Atualizar livro",
+			"url": "http://localhost:3000/api/books/5",
+			"time": 5,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code é 200": true,
+				"Deve atualisar o livro buscado": true
+			},
+			"testPassFailCounts": {
+				"Status code é 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Deve atualisar o livro buscado": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				5
+			],
+			"allTests": [
+				{
+					"Status code é 200": true,
+					"Deve atualisar o livro buscado": true
+				}
+			]
+		},
+		{
+			"id": "d06572b2-1309-4a5b-b13e-d4e9d2edac91",
+			"name": "Atualizar livro eliminado",
+			"url": "http://localhost:3000/api/books/13",
+			"time": 4,
+			"responseCode": {
+				"code": 401,
+				"name": "Unauthorized"
+			},
+			"tests": {
+				"Status code é 404": false,
+				"Validar a mensagem de erro": false
+			},
+			"testPassFailCounts": {
+				"Status code é 404": {
+					"pass": 0,
+					"fail": 1
+				},
+				"Validar a mensagem de erro": {
+					"pass": 0,
+					"fail": 1
+				}
+			},
+			"times": [
+				4
+			],
+			"allTests": [
+				{
+					"Status code é 404": false,
+					"Validar a mensagem de erro": false
+				}
+			]
+		},
+		{
+			"id": "e84570c4-2b86-45d6-a325-0c1a380da502",
+			"name": "Criar reserva de livro",
+			"url": "http://localhost:3000/api/reservations",
+			"time": 4,
+			"responseCode": {
+				"code": 401,
+				"name": "Unauthorized"
+			},
+			"tests": {
+				"Status code é 201": false
+			},
+			"testPassFailCounts": {
+				"Status code é 201": {
+					"pass": 0,
+					"fail": 1
+				}
+			},
+			"times": [
+				4
+			],
+			"allTests": [
+				{
+					"Status code é 201": false
+				}
+			]
+		},
+		{
+			"id": "c24c2f03-6bff-4cdf-b9e7-acb49b1df97e",
+			"name": "Cancelar recerva",
+			"url": "http://localhost:3000/api/reservations/11",
+			"time": 3,
+			"responseCode": {
+				"code": 401,
+				"name": "Unauthorized"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "24abf096-1061-4668-ae22-7c6848f37715",
+			"name": "Listar reservas",
+			"url": "http://localhost:3000/api/reservations?status=active&limit=20&offset=0&orderBy=desc",
+			"time": 3,
+			"responseCode": {
+				"code": 401,
+				"name": "Unauthorized"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 397,
+	"collection": {
+		"requests": [
+			{
+				"id": "5baeeb66-d69b-48bf-a704-b3389675da0e",
+				"method": "POST"
+			},
+			{
+				"id": "752517d1-ffc2-48d2-96f1-d98b7fa9566d",
+				"method": "POST"
+			},
+			{
+				"id": "e011d5e6-bcdb-4aae-9505-a16077ed0db5",
+				"method": "GET"
+			},
+			{
+				"id": "e046e000-be1c-4a83-ab08-ac0481a9ce41",
+				"method": "PUT"
+			},
+			{
+				"id": "10d39205-5495-41e7-a331-21bf52138782",
+				"method": "DELETE"
+			},
+			{
+				"id": "2b8e26a9-c174-4a89-9a5f-b96d9d3e138f",
+				"method": "GET"
+			},
+			{
+				"id": "64e051ce-b8fc-43a3-95a6-2458d2c21a4e",
+				"method": "POST"
+			},
+			{
+				"id": "06233610-68df-425f-8abb-743a411cdf9c",
+				"method": "POST"
+			},
+			{
+				"id": "2925ac56-b32d-4544-b7c1-d7c2d83a70ce",
+				"method": "GET"
+			},
+			{
+				"id": "507007ab-14a8-407d-85a7-421df4a69f84",
+				"method": "PUT"
+			},
+			{
+				"id": "42c46cb6-84fa-48be-a3d6-eaa04f2e3839",
+				"method": "PUT"
+			},
+			{
+				"id": "78fbb7eb-0c37-40a2-aa44-f08c0d33af5f",
+				"method": "GET"
+			},
+			{
+				"id": "fe75ea32-ebd2-4cc4-af34-c4a11cef3916",
+				"method": "GET"
+			},
+			{
+				"id": "f5c7a478-5a7c-40b8-85db-03cef558c6d1",
+				"method": "GET"
+			},
+			{
+				"id": "5ad7ee25-057d-4632-8313-cb14f1484089",
+				"method": "DELETE"
+			},
+			{
+				"id": "dfb56d17-76e2-4121-b768-4bbb29c6a442",
+				"method": "GET"
+			},
+			{
+				"id": "1bf5e46c-6260-4ad8-ba5f-f5ab4a5a92e5",
+				"method": "PUT"
+			},
+			{
+				"id": "d06572b2-1309-4a5b-b13e-d4e9d2edac91",
+				"method": "PUT"
+			},
+			{
+				"id": "e84570c4-2b86-45d6-a325-0c1a380da502",
+				"method": "POST"
+			},
+			{
+				"id": "c24c2f03-6bff-4cdf-b9e7-acb49b1df97e",
+				"method": "DELETE"
+			},
+			{
+				"id": "24abf096-1061-4668-ae22-7c6848f37715",
+				"method": "GET"
+			}
+		]
+	}
+}
